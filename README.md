@@ -37,7 +37,7 @@
 ## Capturas de Pantalla
 
 ### Caso #1: Formulario en estado inicial
-<img width="795" height="608" alt="FormInicial1" src="https://github.com/user-attachments/assets/066a50ed-3643-46bb-9b44-9bfcf22f4a86" />
+<img width="795" height="611" alt="image" src="https://github.com/user-attachments/assets/a417d6c1-bf99-496c-bc13-847603f6f034" />
 
 
 ### Caso #2: Cálculo de pedido realizado
