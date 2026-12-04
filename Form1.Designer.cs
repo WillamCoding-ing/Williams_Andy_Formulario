@@ -126,7 +126,6 @@
             rbFamiliar.Name = "rbFamiliar";
             rbFamiliar.Size = new Size(71, 21);
             rbFamiliar.TabIndex = 6;
-            rbFamiliar.TabStop = true;
             rbFamiliar.Text = "Familiar";
             rbFamiliar.UseVisualStyleBackColor = true;
             rbFamiliar.CheckedChanged += radioButton2_CheckedChanged;
@@ -139,7 +138,6 @@
             rbMediana.Name = "rbMediana";
             rbMediana.Size = new Size(77, 21);
             rbMediana.TabIndex = 5;
-            rbMediana.TabStop = true;
             rbMediana.Text = "Mediana";
             rbMediana.UseVisualStyleBackColor = true;
             rbMediana.CheckedChanged += radioButton1_CheckedChanged;
@@ -151,8 +149,7 @@
             rbPersonal.Location = new Point(30, 36);
             rbPersonal.Name = "rbPersonal";
             rbPersonal.Size = new Size(76, 21);
-            rbPersonal.TabIndex = 0;
-            rbPersonal.TabStop = true;
+            rbPersonal.TabIndex = 4;
             rbPersonal.Text = "Personal";
             rbPersonal.UseVisualStyleBackColor = true;
             rbPersonal.CheckedChanged += rbPersonal_CheckedChanged;
@@ -178,7 +175,7 @@
             chkVegetales.Location = new Point(31, 90);
             chkVegetales.Name = "chkVegetales";
             chkVegetales.Size = new Size(83, 21);
-            chkVegetales.TabIndex = 2;
+            chkVegetales.TabIndex = 9;
             chkVegetales.Text = "Vegetales";
             chkVegetales.UseVisualStyleBackColor = true;
             chkVegetales.CheckedChanged += chkVegetales_CheckedChanged;
@@ -190,7 +187,7 @@
             chkPepperoni.Location = new Point(31, 63);
             chkPepperoni.Name = "chkPepperoni";
             chkPepperoni.Size = new Size(87, 21);
-            chkPepperoni.TabIndex = 1;
+            chkPepperoni.TabIndex = 8;
             chkPepperoni.Text = "Pepperoni";
             chkPepperoni.UseVisualStyleBackColor = true;
             chkPepperoni.CheckedChanged += checkBox2_CheckedChanged;
@@ -202,7 +199,7 @@
             chkQueso.Location = new Point(31, 36);
             chkQueso.Name = "chkQueso";
             chkQueso.Size = new Size(98, 21);
-            chkQueso.TabIndex = 0;
+            chkQueso.TabIndex = 7;
             chkQueso.Text = "Queso Extra";
             chkQueso.UseVisualStyleBackColor = true;
             chkQueso.CheckedChanged += chkQueso_CheckedChanged;
@@ -228,8 +225,7 @@
             rbLocal.Location = new Point(27, 90);
             rbLocal.Name = "rbLocal";
             rbLocal.Size = new Size(85, 21);
-            rbLocal.TabIndex = 5;
-            rbLocal.TabStop = true;
+            rbLocal.TabIndex = 12;
             rbLocal.Text = "En el local";
             rbLocal.UseVisualStyleBackColor = true;
             rbLocal.CheckedChanged += rbLocal_CheckedChanged;
@@ -241,8 +237,7 @@
             rbDomicilio.Location = new Point(27, 63);
             rbDomicilio.Name = "rbDomicilio";
             rbDomicilio.Size = new Size(91, 21);
-            rbDomicilio.TabIndex = 2;
-            rbDomicilio.TabStop = true;
+            rbDomicilio.TabIndex = 11;
             rbDomicilio.Text = "A domicilio";
             rbDomicilio.UseVisualStyleBackColor = true;
             rbDomicilio.CheckedChanged += rbDomicilio_CheckedChanged;
@@ -254,8 +249,7 @@
             rbLlevar.Location = new Point(27, 36);
             rbLlevar.Name = "rbLlevar";
             rbLlevar.Size = new Size(87, 21);
-            rbLlevar.TabIndex = 1;
-            rbLlevar.TabStop = true;
+            rbLlevar.TabIndex = 10;
             rbLlevar.Text = "Para llevar";
             rbLlevar.UseVisualStyleBackColor = true;
             rbLlevar.CheckedChanged += rbLlevar_CheckedChanged;
@@ -282,7 +276,7 @@
             nudCantidad.Location = new Point(552, 64);
             nudCantidad.Name = "nudCantidad";
             nudCantidad.Size = new Size(85, 25);
-            nudCantidad.TabIndex = 5;
+            nudCantidad.TabIndex = 3;
             nudCantidad.ValueChanged += numericUpDown1_ValueChanged;
             // 
             // txtTelefono
@@ -290,7 +284,7 @@
             txtTelefono.Location = new Point(156, 66);
             txtTelefono.Name = "txtTelefono";
             txtTelefono.Size = new Size(205, 25);
-            txtTelefono.TabIndex = 4;
+            txtTelefono.TabIndex = 2;
             txtTelefono.TextChanged += txtTelefono_TextChanged;
             // 
             // txtNombre
@@ -298,7 +292,7 @@
             txtNombre.Location = new Point(156, 29);
             txtNombre.Name = "txtNombre";
             txtNombre.Size = new Size(591, 25);
-            txtNombre.TabIndex = 3;
+            txtNombre.TabIndex = 1;
             txtNombre.TextChanged += txtNombre_TextChanged;
             // 
             // lblTituloCantidad

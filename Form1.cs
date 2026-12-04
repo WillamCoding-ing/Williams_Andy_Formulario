@@ -12,6 +12,7 @@ namespace Formulario_Paneles
         const decimal descuento = 0.05m;
         const decimal domicilio = 150m;
 
+
         public Form1()
         {
             InitializeComponent();
@@ -34,12 +35,12 @@ namespace Formulario_Paneles
 
         private void radioButton2_CheckedChanged(object sender, EventArgs e)
         {
-
+        if (rbFamiliar.Checked) grpExtras.Enabled = true;
         }
 
         private void radioButton1_CheckedChanged(object sender, EventArgs e)
         {
-
+        if (rbMediana.Checked) grpExtras.Enabled = true;
         }
 
         private void chkQueso_CheckedChanged(object sender, EventArgs e)
@@ -69,7 +70,7 @@ namespace Formulario_Paneles
 
         private void rbPersonal_CheckedChanged(object sender, EventArgs e)
         {
-
+        if (rbPersonal.Checked) grpExtras.Enabled = true;
         }
 
         private void rbLlevar_CheckedChanged(object sender, EventArgs e)
@@ -166,6 +167,8 @@ namespace Formulario_Paneles
             lblRecargo.Text = $"RD$ {recargoAplicado:N2}";
             lblTotal.Text = $"TOTAL A PAGAR: RD$ {total:N2}";
 
+            pnlResumen.Visible = true;
+
         }
 
         private void btnLimpiar_Click(object sender, EventArgs e)
@@ -193,13 +196,29 @@ namespace Formulario_Paneles
 
         private void btnSalir_Click(object sender, EventArgs e)
         {
-            Close();
+            DialogResult respuesta = MessageBox.Show(
+                    "¿Está seguro de que desea salir de la aplicación?",
+                    "Confirmar salida",
+                    MessageBoxButtons.YesNo,
+                    MessageBoxIcon.Question);
+
+            if (respuesta == DialogResult.Yes)
+            {
+                Close();
+            }
         }
 
         private void Form1_Load(object sender, EventArgs e)
         {
             nudCantidad.Minimum = 1;
             nudCantidad.Maximum = 20;
+            nudCantidad.Value = 1;
+
+            grpExtras.Enabled = false;
+            pnlResumen.Visible = false;
+            rbPersonal.Checked = false;
+            rbMediana.Checked = false;
+            rbFamiliar.Checked = false;
         }
     }
 }
